@@ -1,5 +1,5 @@
 const jajanan1 = "Tiwul";
-const jajanan2 = "Cenil";
+const jajanan2 = "Gethuk";
 const jajanan3 = "Putu Ayu";
 const jajanan4 = "Tape";
 const jajanan5 = "Kerupuk Pedas";
