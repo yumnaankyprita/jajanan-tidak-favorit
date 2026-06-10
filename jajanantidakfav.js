@@ -2,7 +2,7 @@ const jajanan1 = "Tiwul";
 const jajanan2 = "Cenil";
 const jajanan3 = "Putu Ayu";
 const jajanan4 = "Tape";
-const jajanan5 = "Kerupuk Pedas";
+const jajanan5 = "bubur mutiara";
 
 console.log("Jajanan yang tidak favorit:");
 console.log("1. " + jajanan1);
