@@ -1,4 +1,4 @@
-const jajanan1 = "Tiwul";
+const jajanan1 = "Ketan";
 const jajanan2 = "Cenil";
 const jajanan3 = "Putu Ayu";
 const jajanan4 = "Tape";
